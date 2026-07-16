@@ -1,0 +1,83 @@
+{
+  "schema": "bipu-ori-professor-profile/v0",
+  "handle": "Metasyn",
+  "slug": "metasyn",
+  "repo": "professor-ori-metasyn",
+  "source": "open-research-institute-discord-public-mirror",
+  "source_archive": "https://github.com/leo-guinan/ori-discord-beamline-baseline/blob/main/data/public/content/archive.json",
+  "privacy_boundary": "Pseudonymous Discord handle and aggregate activity only; numeric Discord user IDs and raw message text excluded from this repo.",
+  "message_count": 2194,
+  "active_days": 188,
+  "first_seen": "2025-02-27T13:58:29.655000+00:00",
+  "last_seen": "2026-07-01T12:27:39.002000+00:00",
+  "top_channels": [
+    {
+      "channel": "metasyns-log",
+      "messages": 1587
+    },
+    {
+      "channel": "general",
+      "messages": 157
+    },
+    {
+      "channel": "✝️🌅tiantmin-log",
+      "messages": 87
+    },
+    {
+      "channel": "🎵✍️franklins-log",
+      "messages": 48
+    },
+    {
+      "channel": "✍️defenders-log",
+      "messages": 34
+    },
+    {
+      "channel": "🎨🕹️emergent-log",
+      "messages": 34
+    },
+    {
+      "channel": "🛠️ori-protocol",
+      "messages": 30
+    },
+    {
+      "channel": "dev",
+      "messages": 23
+    }
+  ],
+  "frequent_mentions": [
+    {
+      "handle": "Defender",
+      "count": 200
+    },
+    {
+      "handle": "Tim",
+      "count": 73
+    },
+    {
+      "handle": "Faraday",
+      "count": 56
+    },
+    {
+      "handle": "Shadow_Rebbe",
+      "count": 30
+    },
+    {
+      "handle": "ONION",
+      "count": 24
+    },
+    {
+      "handle": "Benjamin Isaac",
+      "count": 22
+    },
+    {
+      "handle": "Hephaistos Fnord",
+      "count": 22
+    },
+    {
+      "handle": "Emergent",
+      "count": 20
+    }
+  ],
+  "professor_gate": "https://chat.hitchhikersguidetothefuture.com/from/metasyn?source=ori-discord&campaign=first-month",
+  "generated_at": "2026-07-16T20:21:45.509192+00:00"
+}
